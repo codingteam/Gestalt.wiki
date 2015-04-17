@@ -81,14 +81,16 @@ For each user and for each repo, provides average number of commits pushed today
 
 ```json
 [ { "type": "user_stats"
-  , [ { "user": "Minoru"
+  , "stats": [ {
+        "user": "Minoru"
       , "user_url": "https://github.com/Minoru"
       , "day_average": 1
       , "week_average": 1
       , "month_average": 1
   } ] }
 , { "type": "repo_stats"
-  , [ { "repo": "world-domination"
+  , "stats": [ {
+        "repo": "world-domination"
       , "repo-url": "https://github.com/orgs/codingteam/world-domination"
       , "day_average": 15
       , "week_average": 1050
