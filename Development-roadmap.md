@@ -7,5 +7,5 @@ This is a rough outline of what we're going to use and how we're going to approa
 
 # Steps
 
-1. Devise the public API
+1. Devise the [[public API]]
 2. Do everything else ☺
