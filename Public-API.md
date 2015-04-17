@@ -103,3 +103,26 @@ For each user and for each repo, provides average number of commits pushed today
 Body: empty
 
 # Analytics
+
+## URL
+
+`/organizations/codingteam/analytics`
+
+## Responses
+
+### `200 OK`
+
+Body:
+
+```json
+[ { "user": "Minoru"
+  , "user-url": "http://github.com/Minoru"
+  , "repos-per-language": {
+      "haskell": 1
+    , "shell": 1
+} } ]
+```
+
+### `204 No content`
+
+Body: empty
