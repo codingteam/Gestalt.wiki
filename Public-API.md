@@ -69,4 +69,35 @@ Body: empty
 
 # Activity
 
+## URL
+
+`/organizations/codingteam/activity`
+
+## Responses
+
+### `200 OK`
+
+For each user and for each repo, provides average number of commits pushed today, in the last 7 days (week) and last 30 days (month).
+
+```json
+[ { "type": "user_stats"
+  , [ { "user": "Minoru"
+      , "user_url": "https://github.com/Minoru"
+      , "day_average": 1
+      , "week_average": 1
+      , "month_average": 1
+  } ] }
+, { "type": "repo_stats"
+  , [ { "repo": "world-domination"
+      , "repo-url": "https://github.com/orgs/codingteam/world-domination"
+      , "day_average": 15
+      , "week_average": 1050
+      , "month_average": 100500
+} ] } ]
+```
+
+### `204 No content`
+
+Body: empty
+
 # Analytics
