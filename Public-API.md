@@ -25,7 +25,7 @@ Body:
   , "user_url": "https://github.com/Minoru"
   , "assignee": "ForNeVeR"
   , "assignee_url": "https://github.com/ForNeVeR"
-  , "labels": ["bug", "feature", "etc"]
+  , "label": "bug|feature etc."
   , "status": "open|closed|reopened"
   , "datetime": "2015-04-17T01:23:45Z"
   }
