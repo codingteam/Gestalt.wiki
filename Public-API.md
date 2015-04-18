@@ -10,6 +10,16 @@ Empty fields might be omitted.
 
 `/organizations/codingteam/news`
 
+Optional parameters:
+
+* `since`
+
+  Accepts a date in ISO 8601 format (`YYYY-MM-DDTHH:MM:SSZ`). Only events that occurred on this or later date will be returned.
+
+* `until`
+
+  Accepts a date in ISO 8601 format (`YYYY-MM-DDTHH:MM:SSZ`). Only events that occurred on this or earlier date will be returned.
+
 ## Responses
 
 ### `200 OK`
