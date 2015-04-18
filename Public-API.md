@@ -111,8 +111,8 @@ Body:
 
 ```json
 [ { "user": "Minoru"
-  , "user-url": "http://github.com/Minoru"
-  , "repos-per-language": {
+  , "user_url": "http://github.com/Minoru"
+  , "repos_per_language": {
       "haskell": 1
     , "shell": 1
 } } ]
