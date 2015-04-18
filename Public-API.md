@@ -56,7 +56,7 @@ Body:
   , "repo": "world-domination"
   , "repo_url": "https://github.com/orgs/codingteam/world-domination"
   , "branch": "develop"
-  , "count": "42"
+  , "commits_count": "42"
   , "datetime": "2015-04-17T01:23:45Z"
 } ]
 ```
