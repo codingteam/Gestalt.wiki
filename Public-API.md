@@ -91,7 +91,7 @@ For each user and for each repo, provides average number of commits pushed today
 , { "type": "repo_stats"
   , "stats": [ {
         "repo": "world-domination"
-      , "repo-url": "https://github.com/orgs/codingteam/world-domination"
+      , "repo_url": "https://github.com/orgs/codingteam/world-domination"
       , "day_average": 15
       , "week_average": 1050
       , "month_average": 100500
