@@ -77,7 +77,7 @@ Body: empty
 
 ### `200 OK`
 
-For each user and for each repo, provides average number of commits pushed today, in the last 7 days (week) and last 30 days (month).
+For each user and for each repo, provides average number of commits pushed today, in the last 7 days (week) and last 30 days (month). Please note: this means that the commits are counted toward the day they were pushed on, not the day they were commited on.
 
 ```json
 { "repos": [ { "name": "world-domination",
