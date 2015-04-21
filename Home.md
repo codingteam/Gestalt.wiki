@@ -1,3 +1,3 @@
 Welcome to the Gestalt wiki!
 
-If you want to participate in the development, start by reading our [[development roadmap]].
+For the moment, the only document we keep here is [[the draft of our public API|Public API]].
