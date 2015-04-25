@@ -1,4 +1,4 @@
-This document is a draft of our public API. Please refer to [issue #4](/codingteam/Gestalt/issues/4) for general discussion, or to issues [#1](/codingteam/Gestalt/issues/1), [#2](/codingteam/Gestalt/issues/2) and [#3](/codingteam/Gestalt/issues/3) for discussions of specific features provided by the API.
+This document is version 1 of our public API. If you think it lacks an important feature, please [open an issue](https://github.com/codingteam/Gestalt/issues/new).
 
 The public API is read-only, so the only HTTP verb supported is `GET`; everything else results in `400 Bad Request`.
 
