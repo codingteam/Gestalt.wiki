@@ -4,6 +4,32 @@ The public API is read-only, so the only HTTP verb supported is `GET`; everythin
 
 Empty fields might be omitted.
 
+# Repos
+
+## URL
+
+`/organizations/codingteam/repos`
+
+## Responses
+
+### `200 OK`
+
+  ```json
+[ { "name": "naggum"
+  , "stargazers_count": 7
+  , "forks_count": 1
+  , "description": ".Net-based lisp for a more civilized age"
+  , "created_at": "2011-11-03T13:59:46Z"
+  , "updated_at": "2016-03-11T08:01:01Z"
+  , "pushed_at": "2016-03-17T08:28:56Z"
+  , "homepage": "http://naggum.readthedocs.org/"
+  , "language": "F#"
+  , "open_issues_count": 26
+  , "url": "https://github.com/codingteam/naggum"
+  , "fork": false
+}]
+  ```
+
 # News
 
 ## URL
